@@ -4,6 +4,6 @@ Welcome to the codingDojo wiki!
 
 | Termin        | Wo            | Wer                       | Was           |
 | ------------- |:-------------:|:-------------------------:|:--------------|
-| 31.01.2018    |  mario1976    |mario1976, hzahn, thbecker | robotnames.   |
+| 31.01.2018    |  mario1976    |mario1976, hzahn, thbecker | robotnames    |
 |               |               |                           |               |
 |               |               |                           |               |
